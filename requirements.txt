@@ -1,0 +1,16 @@
+# Python 3.12.3. The three pinned versions are the ones recorded in results/o_options/trade/*/run.json.
+# The other packages were installed in late November 2026 at their then current releases.
+numpy==2.5.5
+pandas==3.1.1
+scipy
+scikit-learn
+joblib
+numba
+pyarrow
+matplotlib
+torch
+arch
+phate
+ripser
+databento
+pytest
